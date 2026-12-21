@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord — Baraka</title>
+  <meta name="description" content="Espace église Baraka : suivez les dons, les appels de fonds et les versements automatiques reçus sur le compte KkiaPay de votre lieu de culte.">
+  <meta name="theme-color" content="#211A0B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F4B800'/%3E%3Cpath d='M44 36c3.5-3.4 7-7.6 7-13A10.5 10.5 0 0 0 40.5 12.5c-3.4 0-6 1.2-8.5 4-2.5-2.8-5.1-4-8.5-4A10.5 10.5 0 0 0 13 23c0 5.4 3.5 9.6 7 13l12 12z' fill='none' stroke='%232A2110' stroke-width='4.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#app-content">Aller au contenu</a>
+
+  <div class="app">
+    <!-- ===================== BARRE LATÉRALE ===================== -->
+    <aside class="side" aria-label="Navigation de l'espace église">
+      <a href="index.html" class="logo logo--light side-logo" aria-label="Baraka — accueil">
+        <span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+        <span>Baraka</span>
+      </a>
+      <div class="side-label">Menu</div>
+      <nav class="side-nav" id="side-nav" aria-label="Sections du tableau de bord">
+        <a href="#top" class="is-active" data-nav="top"><svg class="ic" aria-hidden="true"><use href="#i-grid"></use></svg> Tableau de bord</a>
+        <a href="#dons" data-nav="dons"><svg class="ic" aria-hidden="true"><use href="#i-list"></use></svg> Liste des dons</a>
+        <a href="#evenements" data-nav="evenements"><svg class="ic" aria-hidden="true"><use href="#i-calendar"></use></svg> Événements</a>
+        <a href="#qr" data-nav="qr"><svg class="ic" aria-hidden="true"><use href="#i-qr"></use></svg> Mon code QR</a>
+        <a href="#versements" data-nav="versements"><svg class="ic" aria-hidden="true"><use href="#i-repeat"></use></svg> Versements auto</a>
+        <a href="#parametres" data-nav="parametres"><svg class="ic" aria-hidden="true"><use href="#i-settings"></use></svg> Paramètres</a>
+      </nav>
+      <div class="side-foot">
+        <span class="side-foot-ic"><svg class="ic" aria-hidden="true"><use href="#i-shield-check"></use></svg></span>
+        <div><strong id="side-user">Paroisse Saint-Michel</strong><span>Responsable</span></div>
+      </div>
+    </aside>
+
+    <!-- ===================== CONTENU ===================== -->
+    <div class="app-main" id="top">
+      <header class="topbar">
+        <label class="search">
+          <svg class="ic" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input type="search" id="global-search" placeholder="Rechercher un don, un donateur, un événement" aria-label="Rechercher un don, un donateur ou un événement" autocomplete="off">
+        </label>
+        <div class="top-actions">
+          <a class="icon-btn" href="console.html" title="Console plateforme" aria-label="Ouvrir la console plateforme">
+            <svg class="ic" aria-hidden="true"><use href="#i-monitor"></use></svg>
+          </a>
+          <span class="user-chip">
+            <span class="user-avatar" id="user-avatar">SM</span>
+            <span><strong>Responsable</strong><small id="user-church">Saint-Michel</small></span>
+          </span>
+        </div>
+      </header>
+
+      <main class="app-content" id="app-content" tabindex="-1">
+        <noscript><p>JavaScript est requis pour afficher le tableau de bord.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <!-- ===================== MODALE : NOUVEL APPEL DE FONDS ===================== -->
+  <div class="modal-backdrop" id="modal-event" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-event-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-event-title">Nouvel appel de fonds</h3>
+          <p>Visible par les donateurs dès le scan du QR code de votre lieu de culte.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Fermer">
+          <svg class="ic" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+      <form id="event-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="ev-categorie">Catégorie</label>
+          <select id="ev-categorie" class="select" name="categorie">
+            <option value="Appel de fonds">Appel de fonds</option>
+            <option value="Événement">Événement</option>
+            <option value="Solidarité">Solidarité</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="ev-titre">Titre</label>
+          <input id="ev-titre" class="input" name="titre" maxlength="70" placeholder="Ex. Réfection du clocher" required>
+        </div>
+        <div class="form-grid cols-2">
+          <div class="field">
+            <label for="ev-objectif">Objectif (FCFA)</label>
+            <input id="ev-objectif" class="input" name="objectif" type="number" min="1000" step="500" placeholder="1 500 000" required>
+          </div>
+          <div class="field">
+            <label for="ev-date">Date limite <span class="muted" style="font-weight:500">(facultatif)</span></label>
+            <input id="ev-date" class="input" name="dateLimite" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="ev-desc">Description <span class="muted" style="font-weight:500">(facultatif)</span></label>
+          <textarea id="ev-desc" class="textarea" name="desc" maxlength="220" placeholder="Quelques mots pour mobiliser les fidèles…"></textarea>
+        </div>
+        <p class="field-error" id="event-form-error" role="alert" hidden></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal>Annuler</button>
+          <button type="submit" class="btn btn-gold">Publier l'appel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toasts" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="assets/js/qrcode.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/kkiapay.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baraka — Recevez les dons de vos fidèles, simplement.</title>
+  <meta name="description" content="Baraka : la plateforme de dons pour les églises, paroisses et mosquées. Un code QR par lieu de culte, des dons par Mobile Money ou carte, versés instantanément au lieu de culte via KkiaPay Marketplace.">
+  <meta name="theme-color" content="#FFFBF0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F4B800'/%3E%3Cpath d='M44 36c3.5-3.4 7-7.6 7-13A10.5 10.5 0 0 0 40.5 12.5c-3.4 0-6 1.2-8.5 4-2.5-2.8-5.1-4-8.5-4A10.5 10.5 0 0 0 13 23c0 5.4 3.5 9.6 7 13l12 12z' fill='none' stroke='%232A2110' stroke-width='4.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body class="landing">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Baraka — accueil">
+        <span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+        <span>Baraka</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#comment-ca-marche">Comment ça marche</a>
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#dons-anonymes">Dons anonymes</a>
+        <a href="#repartition">Répartition auto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="dashboard.html" class="btn btn-ghost btn-sm header-login">Connexion</a>
+        <a href="dashboard.html" class="btn btn-gold btn-sm">Espace église</a>
+        <button class="nav-burger" id="nav-burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="ic" aria-hidden="true"><use href="#i-list"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <a href="#comment-ca-marche">Comment ça marche</a>
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#dons-anonymes">Dons anonymes</a>
+        <a href="#repartition">Répartition auto</a>
+        <a href="dashboard.html">Connexion</a>
+        <a href="console.html">Console plateforme</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-tag">
+            <svg class="ic" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+            Pour églises, paroisses et mosquées
+          </span>
+          <h1>Recevez les dons de<br>vos fidèles,<br><span class="hl">simplement.</span></h1>
+          <p class="hero-lead">
+            Chaque lieu de culte dispose de son compte et de son code QR. Le donateur scanne, choisit une cause, donne en son nom ou anonymement. À l'instant du paiement, le don part sur le compte KkiaPay de votre lieu de culte. Vous suivez tout par jour, semaine, mois ou année.
+          </p>
+          <div class="hero-cta">
+            <a href="don.html?eglise=saint-michel" class="btn btn-gold btn-lg">
+              Voir le parcours de don
+              <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a href="dashboard.html" class="btn btn-outline btn-lg">Voir le tableau de bord</a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-credit-card"></use></svg> Mobile Money et carte</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-shield-check"></use></svg> Paiement sécurisé</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-receipt"></use></svg> Reçu au donateur</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Exemple de code QR de don pour la Paroisse Saint-Michel">
+          <div class="hero-stage">
+            <div class="gold-card">
+              <div class="qr-card">
+                <div class="qr-card-head">
+                  <span class="qr-church"><svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg></span>
+                  <div>
+                    <strong>Paroisse Saint-Michel</strong>
+                    <span>Catholique · Cotonou</span>
+                  </div>
+                </div>
+                <a class="qr-box" id="hero-qr" href="don.html?eglise=saint-michel" aria-label="Ouvrir la page de don (le code QR pointe vers cette page)"></a>
+                <div class="qr-caption">
+                  <svg class="ic" aria-hidden="true"><use href="#i-qr"></use></svg>
+                  Scannez pour faire un don
+                </div>
+                <div class="qr-note">Exemple de code QR · données fictives</div>
+              </div>
+            </div>
+
+            <div class="float-card float-anon">
+              <span class="float-ic float-ic--beige"><svg class="ic" aria-hidden="true"><use href="#i-eye-off"></use></svg></span>
+              <div><strong>Don anonyme</strong><span>Identité jamais affichée</span></div>
+            </div>
+            <div class="float-card float-don">
+              <span class="float-ic float-ic--gold"><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+              <div><strong>+ 10 000 FCFA</strong><span>Offrande · à l'instant</span></div>
+            </div>
+            <div class="float-card float-rev">
+              <span class="float-ic float-ic--green"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"></use></svg></span>
+              <div><strong>Versé instantanément</strong><span>Via KkiaPay Marketplace</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BANDEAU CULTES ===================== -->
+    <section class="cultes" aria-label="Ouvert à tous les cultes">
+      <div class="container cultes-inner">
+        <h2>Ouvert à tous les cultes</h2>
+        <ul class="culte-pills">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg> Église catholique</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg> Église évangélique</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-sparkles"></use></svg> Christianisme céleste</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-moon"></use></svg> Mosquée</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg> Autres communautés</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== TROIS ÉTAPES ===================== -->
+    <section class="section steps-section" id="comment-ca-marche">
+      <div class="container">
+        <span class="eyebrow">
+          <svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg>
+          Pour les lieux de culte
+        </span>
+        <h2 class="section-title">Trois étapes pour commencer à recevoir</h2>
+        <p class="section-lead">Chaque paroisse ou église est enregistrée comme une entité à part entière, avec son propre espace.</p>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg></span>
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Créez le compte de l'église</h3>
+            <p>Nom, culte, localité, responsable et numéro de réception. Votre lieu de culte devient une entité enregistrée sur la plateforme.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-qr"></use></svg></span>
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Affichez votre code QR</h3>
+            <p>Un code QR unique est généré. Imprimez-le sur une affiche, un programme ou un écran, et partagez aussi le lien de don.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Recevez et suivez les dons</h3>
+            <p>Fidèles et donateurs extérieurs donnent depuis leur téléphone. Les dons s'ajoutent à votre tableau de bord en temps réel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PARCOURS DU DONATEUR ===================== -->
+    <section class="journey-wrap" aria-label="Parcours du donateur">
+      <div class="container">
+        <div class="journey">
+          <span class="eyebrow eyebrow--center">
+            <svg class="ic" aria-hidden="true"><use href="#i-smartphone"></use></svg>
+            Parcours du donateur
+          </span>
+          <h2>De la messe au don, en 1 minute</h2>
+          <ol class="journey-steps">
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-qr"></use></svg></span>
+              <strong>Scan du QR</strong>
+              <p>Le donateur scanne le code de sa paroisse.</p>
+            </li>
+            <li class="j-sep" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"></use></svg></li>
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-wallet"></use></svg></span>
+              <strong>Montant</strong>
+              <p>Un montant rapide ou libre, en FCFA.</p>
+            </li>
+            <li class="j-sep" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"></use></svg></li>
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-megaphone"></use></svg></span>
+              <strong>Cause</strong>
+              <p>Appel de fonds, quête, dîme, aide aux enfants…</p>
+            </li>
+            <li class="j-sep" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"></use></svg></li>
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-calendar"></use></svg></span>
+              <strong>Date (option)</strong>
+              <p>Une date pour le don, ou aucune.</p>
+            </li>
+            <li class="j-sep" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"></use></svg></li>
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-credit-card"></use></svg></span>
+              <strong>Paiement</strong>
+              <p>Mobile Money ou carte bancaire.</p>
+            </li>
+            <li class="j-sep" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"></use></svg></li>
+            <li class="j-step">
+              <span class="j-icon"><svg class="ic" aria-hidden="true"><use href="#i-receipt"></use></svg></span>
+              <strong>Reçu</strong>
+              <p>Confirmation envoyée au donateur.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FONCTIONNALITÉS ===================== -->
+    <section class="section features-section" id="fonctionnalites">
+      <div class="container">
+        <span class="eyebrow">
+          <svg class="ic" aria-hidden="true"><use href="#i-grid"></use></svg>
+          Fonctionnalités
+        </span>
+        <h2 class="section-title">Tout ce qu'il faut pour collecter et rendre des comptes</h2>
+
+        <div class="features-grid">
+          <article class="feature-card feature-card--active">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-hand-coins"></use></svg></span>
+            <h3>Appels de fonds et événements</h3>
+            <p>Salle paroissiale, toiture, fête de Noël, aide aux enfants : chaque appel a son objectif, sa date limite et sa barre de progression.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-eye-off"></use></svg></span>
+            <h3>Don anonyme ou nominatif</h3>
+            <p>Le donateur choisit. Anonyme, son identité n'apparaît jamais dans la liste de l'église ; le montant reste compté.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-calendar"></use></svg></span>
+            <h3>Date du don, facultative</h3>
+            <p>Pour une intention ou un anniversaire, le donateur peut dater son don. Il peut aussi ne pas en mettre.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-landmark"></use></svg></span>
+            <h3>Marketplace KkiaPay</h3>
+            <p>Un compte principal Baraka, un sous-compte par lieu de culte et un sous-compte dédié à la commission : l'argent ne transite jamais par un compte tiers.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"></use></svg></span>
+            <h3>Versement instantané, commission 0,75 %</h3>
+            <p>Dès le paiement, 99,25 % du don sont versés sur le compte KkiaPay du lieu de culte. Les 0,75 % de commission Baraka sont déduits du montant donné, sans aucun reversement manuel.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+            <h3>Suivi par période</h3>
+            <p>Total et liste des dons par jour, semaine, mois ou année, avec export pour le conseil paroissial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONFIDENTIALITÉ ===================== -->
+    <section class="section privacy-section" id="dons-anonymes">
+      <div class="container privacy-grid">
+        <div class="privacy-copy">
+          <span class="eyebrow">
+            <svg class="ic" aria-hidden="true"><use href="#i-shield-check"></use></svg>
+            Confidentialité
+          </span>
+          <h2 class="section-title">Donner en son nom, ou dans la discrétion</h2>
+          <p class="privacy-lead">Au moment du don, le donateur choisit lui-même. S'il opte pour l'anonymat, son nom et son numéro n'apparaissent nulle part dans la liste des dons de l'église.</p>
+          <ul class="check-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"></use></svg> Identité masquée pour l'église, y compris pour les responsables</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"></use></svg> Le montant reste compté dans le total</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"></use></svg> Seule la plateforme conserve la trace du paiement</li>
+          </ul>
+        </div>
+
+        <div class="privacy-card" aria-label="Exemple de liste des dons vue par l'église">
+          <div class="pc-head">
+            <strong>Liste des dons · vue de l'église</strong>
+            <span class="badge badge-gold"><svg class="ic" aria-hidden="true"><use href="#i-lock"></use></svg> Anonymat actif</span>
+          </div>
+          <ul class="pc-rows">
+            <li>
+              <span class="pc-avatar">AK</span>
+              <div><div class="pc-name">Adjoi Kpodji</div><div class="pc-sub">Offrande · MTN MoMo</div></div>
+              <div class="pc-amount">5 000 <span>FCFA</span></div>
+            </li>
+            <li>
+              <span class="pc-avatar pc-avatar--anon"><svg class="ic" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+              <div><div class="pc-name pc-name--anon">Donateur anonyme</div><div class="pc-sub">Dîme · Carte bancaire</div></div>
+              <div class="pc-amount">10 000 <span>FCFA</span></div>
+            </li>
+            <li>
+              <span class="pc-avatar">PH</span>
+              <div><div class="pc-name">Pascal Houngbo</div><div class="pc-sub">Appel de fonds · Moov Money</div></div>
+              <div class="pc-amount">20 000 <span>FCFA</span></div>
+            </li>
+            <li>
+              <span class="pc-avatar pc-avatar--anon"><svg class="ic" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+              <div><div class="pc-name pc-name--anon">Donateur anonyme</div><div class="pc-sub">Quête · MTN MoMo</div></div>
+              <div class="pc-amount">1 000 <span>FCFA</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RÉPARTITION AUTOMATIQUE ===================== -->
+    <section class="section central-section" id="repartition">
+      <div class="container">
+        <div class="central">
+          <span class="eyebrow eyebrow--gold">
+            <svg class="ic" aria-hidden="true"><use href="#i-repeat"></use></svg>
+            Répartition automatique
+          </span>
+          <h2 class="section-title">Un paiement, deux comptes crédités à l'instant</h2>
+          <p class="central-lead">Aucun reversement manuel : KkiaPay Marketplace exécute le partage au moment de l'encaissement. Le donateur règle le montant choisi ; la commission Baraka de 0,75 % est déduite de la somme versée.</p>
+
+          <div class="flow">
+            <div class="flow-box">
+              <span class="flow-ic"><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg></span>
+              <h3>Donateurs</h3>
+              <p>Mobile Money, carte bancaire</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">
+              <svg class="ic"><use href="#i-arrow-right"></use></svg>
+              <span>paiement</span>
+            </div>
+            <div class="flow-box flow-box--gold">
+              <span class="flow-ic"><svg class="ic" aria-hidden="true"><use href="#i-landmark"></use></svg></span>
+              <h3>Compte principal Baraka</h3>
+              <p>Marketplace KkiaPay · encaissement</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">
+              <svg class="ic"><use href="#i-arrow-right"></use></svg>
+              <span>répartition</span>
+            </div>
+            <div class="flow-split">
+              <div class="flow-box flow-box--green">
+                <span class="flow-ic"><svg class="ic" aria-hidden="true"><use href="#i-church"></use></svg></span>
+                <div>
+                  <h3>Sous-compte du lieu de culte</h3>
+                  <p>Versé instantanément, sans attendre</p>
+                </div>
+                <b>99,25 %</b>
+              </div>
+              <div class="flow-box flow-box--dark">
+                <span class="flow-ic"><svg class="ic" aria-hidden="true"><use href="#i-coins"></use></svg></span>
+                <div>
+                  <h3>Sous-compte commission Baraka</h3>
+                  <p>Déduite du montant donné</p>
+                </div>
+                <b>0,75 %</b>
+              </div>
+            </div>
+          </div>
+
+          <a href="console.html" class="btn btn-gold central-btn">
+            Voir la console plateforme
+            <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DERNIER APPEL ===================== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <h2 class="section-title">Le point des dons, quand vous voulez</h2>
+            <p>Consultez les dons par jour, semaine, mois ou année. Exportez vos rapports pour le conseil paroissial ou la comptabilité.</p>
+          </div>
+          <a href="dashboard.html" class="btn btn-dark btn-lg">
+            Ouvrir le tableau de bord
+            <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo logo--light">
+            <span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+            <span>Baraka</span>
+          </a>
+          <p>La plateforme de dons pour les lieux de culte. Simple pour le donateur, claire pour l'église.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Plateforme</h4>
+          <a href="#comment-ca-marche">Comment ça marche</a>
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#repartition">Répartition automatique</a>
+          <a href="console.html">Console plateforme</a>
+        </div>
+        <div class="footer-col">
+          <h4>Églises</h4>
+          <a href="dashboard.html">Créer un compte</a>
+          <a href="dashboard.html#qr">Code QR</a>
+          <a href="dashboard.html">Tableau de bord</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:contact@baraka.example">contact@baraka.example</a>
+          <span>Cotonou, Bénin</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Baraka · nom provisoire pour la maquette</span>
+        <span>Données et noms affichés : exemples fictifs</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/js/qrcode.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/landing.js"></script>
+</body>
+</html>

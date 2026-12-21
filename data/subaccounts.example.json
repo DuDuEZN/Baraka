@@ -1,0 +1,12 @@
+{
+  "_comment": "Copiez ce fichier en data/subaccounts.json et remplacez les identifiants par vos vrais identifiants de sous-comptes KkiaPay (sandbox). Les valeurs ci-dessous sont des identifiants logiques de démonstration.",
+  "marketplace": "BARAKA-MARKETPLACE",
+  "commission": "BARAKA-COMMISSION",
+  "eglises": {
+    "saint-michel": "BARAKA-SUB-SAINT-MICHEL",
+    "mosquee-centrale": "BARAKA-SUB-MOSQUEE-CENTRALE",
+    "bethel": "BARAKA-SUB-BETHEL",
+    "sainte-cecile": "BARAKA-SUB-SAINTE-CECILE",
+    "oshoffa": "BARAKA-SUB-OSHOFFA"
+  }
+}
